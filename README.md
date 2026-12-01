@@ -1,6 +1,6 @@
 ﻿# DataGuy practice files
 
-Practice files for the tutorials on the DataGuy YouTube channel, @Dataguy_help. Each tutorial that needs files gets its own folder here, named after the video. Inside you'll find a short README with the video title and link, plus whatever the video uses, like sample data or starter code.
+Practice files for the tutorials on the @dataguy_help YouTube channel. Each tutorial that needs files gets its own folder here, named after the video. Inside you'll find a short README with the video title and link, plus whatever the video uses, like sample data or starter code.
 
 All the data in these files is made up for practice. Download a folder, open the video next to it, and follow along at your own pace.
 
