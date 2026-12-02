@@ -1,6 +1,6 @@
 # Excel Power Query: Combine Excel Files | One Refresh
 
-Practice files for the @dataguy_help video "Excel Power Query: Combine Excel Files | One Refresh". Video link: coming soon (added once the video is published).
+Practice files for the @dataguy_help video "Excel Power Query: Combine Excel Files | One Refresh". Video: https://youtu.be/GTdTHAxYjHs
 
 All the data is made up (a small plant shop called Little Fern). Nothing here is real sales data.
 
