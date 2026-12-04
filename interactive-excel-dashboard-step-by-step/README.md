@@ -2,6 +2,8 @@
 
 Practice files for the @dataguy_help video "Interactive Excel Dashboard Step by Step | Pivot Tables for Beginners".
 
+Video: https://youtu.be/T_QCjg7DlcA
+
 All the data is made up (a fictional company, 1,500 orders from January 2024 to December 2025). Nothing here is real sales data, and every name is invented.
 
 ## What's inside
