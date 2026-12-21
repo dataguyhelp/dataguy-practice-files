@@ -2,7 +2,7 @@
 
 Practice files for the @dataguy_help video "Excel Interview Test for Data Analysts | Score Yourself".
 
-Video: link added here after the video is published.
+Video: https://youtu.be/57B4Xd3GgPg
 
 All the data is made up (400 orders from 2026). Nothing here is real sales data, and every name is invented.
 
